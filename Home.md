@@ -5,7 +5,9 @@ exTrack is a minimalist, easy to use excercise tracking service.
 ### Development setup ###
 
 - Install node.js
-- install nodemon by running " npm install -g nodemon "
+- install nodemon by running " npm install -g nodemon ". Running the server by "nodemon server.js" causes the server to re-started every time the code is changed and saved. 
+- for convenience, install the latest netbeans HTML/PHP edition, this provides code highlighting, autocompletion etc.
+- that should be it - if you encounter additional steps, thanks for adding them here for a smooth developer experience
 
 ### Features ###
 

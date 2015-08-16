@@ -9,6 +9,10 @@ exTrack is a minimalist, easy to use excercise tracking service.
 - for convenience, install the latest netbeans HTML/PHP edition, this provides code highlighting, autocompletion etc.
 - install git
 - install some git GUI client (i.e. git-cola (multi-OS), TortoiseGit (Windows)) if you're so inclined
+- if necessary, install the latest firefox browser and the Firebug add-on, useful for debugging client-side code
+- clone from this repository
+- launch the server by running "nodemon server.js"
+- code away
 - that should be it - if you encounter additional steps, thanks for adding them here for a smooth developer experience
 
 ### Features ###
